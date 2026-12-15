@@ -7,7 +7,7 @@ export ZSH=~/.oh-my-zsh
 # time that oh-my-zsh is loaded.
 
 # bira gnzh muse agnoster gentoo kolo miloshadzic
-ZSH_THEME="bira"
+ ZSH_THEME="bira"
 
 # Uncomment the following line to use case-sensitive completion.
 # CASE_SENSITIVE="true"
@@ -101,7 +101,6 @@ alias -s {c,cpp,cxx,h,hpp,hxx,py,s,asm,el}='emacsclient -t'
 
 #alias -s png='eog'
 #alias -s jpg='eog'
-alias -s {png,jpg,JPG}='eog'
 
 alias -s pdf='evince'
 
@@ -110,6 +109,16 @@ alias -s pdf='evince'
 alias -s {mkv,mp4}='mpv'
 
 alias -s torrent='aria2c'
+
+
+
+if [ "$(uname -n)" = "sublime" ]; then 	# macos
+	alias -s {png,jpg,JPG,jpeg,webp}='mcat'
+else									# oh-my-linux
+	alias -s {png,jpg,JPG,jpeg,webp}='eog'
+fi
+
+
 
 # linux for autojump
 #[[ -s ~/.autojump/etc/profile.d/autojump.sh ]] && . ~/.autojump/etc/profile.d/autojump.sh
