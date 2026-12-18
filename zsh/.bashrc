@@ -513,10 +513,6 @@ if [ "$(uname -n)" = "sublime" ]; then # macos
 	    ssh mav@"$ip" -p 65173
 	}
 
-	# download web video from youtube & b
-	# 	yt-dlp "https://www.bilibili.com/video/BV1fZx96pEZL?t=1.8&p=2"
-	# 	yt-dlp --proxy http://127.0.0.1:8118 --cookies-from-browser chrome "https://x.com/wyybaby1995/status/2119567780446167529/video/1"
-	
 fi
 
 
